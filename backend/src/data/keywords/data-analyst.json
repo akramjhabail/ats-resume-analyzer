@@ -1,0 +1,42 @@
+[
+  "sql",
+  "python",
+  "r",
+  "excel",
+  "tableau",
+  "power bi",
+  "data visualization",
+  "data analysis",
+  "statistics",
+  "data mining",
+  "machine learning",
+  "predictive modeling",
+  "regression",
+  "a/b testing",
+  "hypothesis testing",
+  "pandas",
+  "numpy",
+  "matplotlib",
+  "seaborn",
+  "jupyter",
+  "big data",
+  "etl",
+  "data warehousing",
+  "business intelligence",
+  "kpi",
+  "dashboard",
+  "reporting",
+  "data cleaning",
+  "data transformation",
+  "analytics"
+]
+```
+
+---
+
+## Step 50: Create .gitkeep for uploads folder
+
+**File:** `backend/uploads/.gitkeep`
+```
+# This file ensures the uploads directory is tracked by git
+# Actual uploaded files are ignored via .gitignore
